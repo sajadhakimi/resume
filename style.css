@@ -1,0 +1,71 @@
+body{
+background: url(./background\ 10\ copy.jpg) no-repeat center center/cover ;
+
+
+
+}
+.form{
+                display: flex;
+                flex-direction: column;
+                height: 500px;
+                width: 400px;
+                border: 1px solid rgba(255, 255, 255, 0.443);
+                align-items: center;
+                margin: auto;
+                margin-top: 50px;
+                margin-bottom:47px ;
+                border-radius: 20px;
+                background-color: rgba(240, 248, 255, 0.573);
+                box-shadow: 3px 3px 0 3px rgb(72, 71, 71);
+                
+             
+
+}
+.form h1{
+                color: rgb(0, 0, 0);
+                text-transform: uppercase;
+                margin-bottom: 50px;
+                margin-top: 50px;
+                text-decoration:underline 2px solid rgb(2, 2, 2) ;
+                
+}
+.box{
+                margin-bottom: 50px;
+                height: 50px;
+                width: 300px;
+                border-radius: 15px;
+                border: none;
+                outline: none;
+                padding-left: 10px;
+                font-size: 19px;
+                color: black;
+                box-shadow: inset -3px -3px 2px -1px black;
+                background-color: rgba(240, 248, 255, 0.568);
+
+}
+.submit{
+                height: 50px;
+                width: 120px;
+                border-radius: 20px;
+                border: none;
+                outline: none;
+                font-size: 20px;
+                box-shadow: 3px 3px 0 2px rgb(84, 84, 84);
+
+}
+.submit:hover{
+                background-color: rgb(133, 133, 133);
+                color: white;
+                cursor: pointer;
+}
+input[type=email]:focus{
+                background-color: rgba(207, 207, 207, 0.446);
+               
+
+}
+input[type=password]:focus{
+                background-color: rgba(207, 207, 207, 0.446);
+               
+
+}
+
